@@ -6,7 +6,7 @@ export default function Sidebar() {
         SecureRate
       </h2>
 
-      <p className="text-sm text-[var(--muted)] mt-2">
+      <p className="text-sm text-(--muted) mt-2">
         API Security Platform
       </p>
       <Link
