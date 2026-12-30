@@ -1,43 +1,25 @@
 import DashboardLayout from "@/components/layout/DashboardLayout";
+import StatsGrid from "@/components/dashboard/StatsGrid";
+import TrafficChart from "@/components/dashboard/TrafficChart";
+import SecurityActivity from "@/components/dashboard/SecurityActivity";
 export default function Home() {
   return (
-    <main className="min-h-screen p-10 flex flex-col items-center justify-center gap-8">
+    <DashboardLayout>
+      <div className="space-y-6">
+        <div>
+          <p className="text-sm text-[var(--muted)]">SECURERATE / OVERVIEW</p>
 
-      <div className="text-center">
-        <h1 className="text-4xl font-bold tracking-tight">
-          SecureRate
-        </h1>
+          <h1 className="text-2xl font-bold mt-2">Dashboard Overview</h1>
 
-        <p className="mt-3" style={{ color: "var(--muted)" }}>
-          Privacy-Preserving API Security Platform
-        </p>
+          <p className="text-sm text-[var(--muted)] mt-2">
+            Monitor API traffic and security performance.
+          </p>
+        </div>
+
+        <StatsGrid />
+        <TrafficChart />
+        <SecurityActivity />
       </div>
-
-      <section className="glass glass-hover w-full max-w-2xl p-8">
-        <p className="text-sm" style={{ color: "var(--muted)" }}>
-          DESIGN SYSTEM PREVIEW
-        </p>
-
-        <h2 className="text-2xl font-semibold mt-3">
-          Glassmorphism is ready.
-        </h2>
-
-        <p className="mt-3" style={{ color: "var(--muted)" }}>
-          SecureRate protects APIs through intelligent,
-          distributed rate limiting.
-        </p>
-
-        <button
-          className="mt-6 rounded-lg px-5 py-3 font-medium text-white"
-          style={{
-            background:
-              "linear-gradient(135deg, #9875ff, #6366f1)",
-          }}
-        >
-          Explore Dashboard
-        </button>
-      </section>
-
-    </main>
+    </DashboardLayout>
   );
 }
