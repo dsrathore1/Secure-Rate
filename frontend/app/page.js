@@ -1,5 +1,4 @@
 import DashboardLayout from "@/components/layout/DashboardLayout";
-
 export default function Home() {
   return (
     <main className="min-h-screen p-10 flex flex-col items-center justify-center gap-8">
