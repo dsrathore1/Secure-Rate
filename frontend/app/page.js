@@ -1,3 +1,4 @@
+
 import DashboardLayout from "@/components/layout/DashboardLayout";
 import StatsGrid from "@/components/dashboard/StatsGrid";
 import TrafficChart from "@/components/dashboard/TrafficChart";
@@ -7,13 +8,16 @@ export default function Home() {
   return (
     <DashboardLayout>
       <div className="space-y-6">
+
         {/* Dashboard heading */}
         <div>
           <p className="text-xs tracking-widest text-[var(--muted)]">
             SECURERATE / OVERVIEW
           </p>
 
-          <h1 className="text-2xl font-bold mt-2">Dashboard Overview</h1>
+          <h1 className="text-2xl font-bold mt-2">
+            Dashboard Overview
+          </h1>
 
           <p className="text-sm text-[var(--muted)] mt-2">
             Monitor API traffic and security performance.
@@ -28,6 +32,7 @@ export default function Home() {
 
         {/* Security activity */}
         <SecurityActivity />
+
       </div>
     </DashboardLayout>
   );
