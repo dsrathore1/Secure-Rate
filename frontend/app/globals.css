@@ -1,26 +1,90 @@
+
 @import "tailwindcss";
 
+/* =========================
+   SECURERATE DESIGN SYSTEM
+========================= */
+
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  color-scheme: dark;
+
+  --background: #080b18;
+  --foreground: #f4f4fc;
+
+  --surface: rgba(24, 28, 52, 0.65);
+  --surface-hover: rgba(36, 41, 72, 0.75);
+
+  --border: rgba(255, 255, 255, 0.10);
+
+  --primary: #9875ff;
+  --secondary: #6366f1;
+
+  --muted: #969bb5;
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+[data-theme="light"] {
+  color-scheme: light;
+
+  --background: #f3f4fc;
+  --foreground: #17172b;
+
+  --surface: rgba(255, 255, 255, 0.65);
+  --surface-hover: rgba(255, 255, 255, 0.85);
+
+  --border: rgba(40, 40, 80, 0.12);
+
+  --primary: #7651df;
+  --secondary: #6366f1;
+
+  --muted: #686b83;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+* {
+  box-sizing: border-box;
 }
 
 body {
-  background: var(--background);
+  margin: 0;
+  min-height: 100vh;
+  background:
+    radial-gradient(
+      ellipse at 15% 10%,
+      rgba(112, 76, 255, 0.16),
+      transparent 40%
+    ),
+    radial-gradient(
+      ellipse at 85% 80%,
+      rgba(59, 130, 246, 0.12),
+      transparent 40%
+    ),
+    var(--background);
+
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
+
+  transition:
+    background-color 0.3s ease,
+    color 0.3s ease;
+}
+
+.glass {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  border-radius: 16px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.12);
+}
+
+.glass-hover {
+  transition:
+    background 0.25s ease,
+    border-color 0.25s ease,
+    transform 0.25s ease;
+}
+
+.glass-hover:hover {
+  background: var(--surface-hover);
+  border-color: var(--primary);
+  transform: translateY(-2px);
 }
