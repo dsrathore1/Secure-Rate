@@ -1,6 +1,7 @@
 import "./globals.css";
+
 export const metadata = {
-  title: "SecureRate | API Security Platform",
+  title: "SecureRate",
   description:
     "Privacy-preserving distributed API rate limiting and security platform.",
 };
