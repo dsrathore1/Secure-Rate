@@ -11,14 +11,14 @@ export default function Sidebar() {
       </p>
       <Link
         href="/clients"
-        className="flex items-center gap-3 rounded-xl px-4 py-3 text-sm"
+        className="flex items-center gap-3 rounded-xl px-4 py-3 transition-all duration-300 ease-in-out text-sm"
       >
         {/* <Users size={19} /> */}
         <span>API Clients</span>
       </Link>
       <Link
         href="/policies"
-        className="flex items-center gap-3 rounded-xl px-4 py-3 text-sm"
+        className="flex items-center gap-3 rounded-xl px-4 py-3 transition-all duration-300 ease-in-out text-sm"
       >
         {/* <Users size={19} /> */}
         <span>API Policies</span>

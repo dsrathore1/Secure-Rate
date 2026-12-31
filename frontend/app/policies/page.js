@@ -66,14 +66,14 @@ export default function PoliciesPage() {
         <DashboardLayout>
             <div className="space-y-6">
                 <div>
-                    <p className="text-xs tracking-widest text-[var(--muted)]">
+                    <p className="text-xs tracking-widest text-(--muted)">
                         SECURERATE / POLICIES
                     </p>
                     <h1 className="text-2xl font-bold mt-2">
                         Rate Limit Policies
                     </h1>
-                    <p className="text-sm text-[var(--muted)] mt-2">
-                        Configure request limits and control API access behaviour.
+                    <p className="text-sm text-(--muted) mt-2">
+                        Configure request limits and control API access behavior.
                     </p>
                 </div>
 
@@ -84,7 +84,7 @@ export default function PoliciesPage() {
                         return (
                             <div key={item.title} className="glass glass-hover p-5">
                                 <div className="flex justify-between items-center">
-                                    <p className="text-sm text-[var(--muted)]">
+                                    <p className="text-sm text-(--muted)">
                                         {item.title}
                                     </p>
 
@@ -103,7 +103,7 @@ export default function PoliciesPage() {
                                     {item.value}
                                 </h2>
 
-                                <p className="text-xs text-[var(--muted)] mt-2">
+                                <p className="text-xs text-(--muted) mt-2">
                                     Demonstration data
                                 </p>
                             </div>
@@ -116,7 +116,7 @@ export default function PoliciesPage() {
                         <h2 className="text-lg font-semibold">
                             Configured Policies
                         </h2>
-                        <p className="text-sm text-[var(--muted)] mt-1">
+                        <p className="text-sm text-(--muted) mt-1">
                             Overview of available rate-limiting configurations.
                         </p>
                     </div>
@@ -124,7 +124,7 @@ export default function PoliciesPage() {
                     <div className="overflow-x-auto">
                         <table className="w-full text-sm text-left">
                             <thead>
-                                <tr className="border-b border-[var(--border)] text-[var(--muted)]">
+                                <tr className="border-b border-(--border) text-(--muted)">
                                     <th className="py-4 pr-4">Policy Name</th>
                                     <th className="py-4 pr-4">Request Limit</th>
                                     <th className="py-4 pr-4">Time Window</th>
@@ -136,15 +136,15 @@ export default function PoliciesPage() {
                                 {policies.map((policy) => (
                                     <tr
                                         key={policy.name}
-                                        className="border-b border-[var(--border)] last:border-0"
+                                        className="border-b border-(--border) last:border-0"
                                     >
                                         <td className="py-4 pr-4 font-medium">
                                             {policy.name}
                                         </td>
-                                        <td className="py-4 pr-4 text-[var(--muted)]">
+                                        <td className="py-4 pr-4 text-(--muted)">
                                             {policy.limit}
                                         </td>
-                                        <td className="py-4 pr-4 text-[var(--muted)]">
+                                        <td className="py-4 pr-4 text-(--muted)">
                                             {policy.window}
                                         </td>
                                         <td className="py-4">

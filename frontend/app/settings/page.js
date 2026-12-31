@@ -86,13 +86,13 @@ export default function SettingsPage() {
         <DashboardLayout>
             <div className="space-y-6">
                 <div>
-                    <p className="text-xs tracking-widest text-[var(--muted)]">
+                    <p className="text-xs tracking-widest text-(--muted)">
                         SECURERATE / SETTINGS
                     </p>
                     <h1 className="text-2xl font-bold mt-2">
                         Platform Settings
                     </h1>
-                    <p className="text-sm text-[var(--muted)] mt-2">
+                    <p className="text-sm text-(--muted) mt-2">
                         Review platform configuration and security preferences.
                     </p>
                 </div>
@@ -112,7 +112,7 @@ export default function SettingsPage() {
                                         <h2 className="font-semibold">
                                             {group.title}
                                         </h2>
-                                        <p className="text-xs text-[var(--muted)] mt-1">
+                                        <p className="text-xs text-(--muted) mt-1">
                                             {group.description}
                                         </p>
                                     </div>
@@ -122,13 +122,13 @@ export default function SettingsPage() {
                                     {group.items.map((item) => (
                                         <div
                                             key={item.name}
-                                            className="flex justify-between items-start gap-4 border-t border-[var(--border)] pt-4"
+                                            className="flex justify-between items-start gap-4 border-t border-(--border) pt-4"
                                         >
                                             <div>
                                                 <p className="text-sm font-medium">
                                                     {item.name}
                                                 </p>
-                                                <p className="text-xs text-[var(--muted)] mt-1">
+                                                <p className="text-xs text-(--muted) mt-1">
                                                     {item.description}
                                                 </p>
                                             </div>
@@ -150,7 +150,7 @@ export default function SettingsPage() {
                         <p className="text-sm font-medium">
                             Configuration Preview
                         </p>
-                        <p className="text-xs text-[var(--muted)] mt-1">
+                        <p className="text-xs text-(--muted) mt-1">
                             These settings are demonstration values and are not yet connected to the backend.
                         </p>
                     </div>

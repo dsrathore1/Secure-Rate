@@ -74,13 +74,13 @@ export default function SecurityEventsPage() {
         <DashboardLayout>
             <div className="space-y-6">
                 <div>
-                    <p className="text-xs tracking-widest text-[var(--muted)]">
+                    <p className="text-xs tracking-widest text-(--muted)">
                         SECURERATE / SECURITY EVENTS
                     </p>
                     <h1 className="text-2xl font-bold mt-2">
                         Security Events
                     </h1>
-                    <p className="text-sm text-[var(--muted)] mt-2">
+                    <p className="text-sm text-(--muted) mt-2">
                         Monitor suspicious API activity and security incidents.
                     </p>
                 </div>
@@ -92,7 +92,7 @@ export default function SecurityEventsPage() {
                         return (
                             <div key={item.title} className="glass glass-hover p-5">
                                 <div className="flex justify-between items-center">
-                                    <p className="text-sm text-[var(--muted)]">
+                                    <p className="text-sm text-(--muted)">
                                         {item.title}
                                     </p>
 
@@ -111,7 +111,7 @@ export default function SecurityEventsPage() {
                                     {item.value}
                                 </h2>
 
-                                <p className="text-xs text-[var(--muted)] mt-2">
+                                <p className="text-xs text-(--muted) mt-2">
                                     Demonstration data
                                 </p>
                             </div>
@@ -124,7 +124,7 @@ export default function SecurityEventsPage() {
                         <h2 className="text-lg font-semibold">
                             Recent Security Events
                         </h2>
-                        <p className="text-sm text-[var(--muted)] mt-1">
+                        <p className="text-sm text-(--muted) mt-1">
                             Review recent API activity and detected incidents.
                         </p>
                     </div>
@@ -132,7 +132,7 @@ export default function SecurityEventsPage() {
                     <div className="overflow-x-auto">
                         <table className="w-full text-sm text-left">
                             <thead>
-                                <tr className="border-b border-[var(--border)] text-[var(--muted)]">
+                                <tr className="border-b border-(--border) text-(--muted)">
                                     <th className="py-4 pr-4">Event ID</th>
                                     <th className="py-4 pr-4">Event Type</th>
                                     <th className="py-4 pr-4">Client ID</th>
@@ -146,7 +146,7 @@ export default function SecurityEventsPage() {
                                 {securityEvents.map((event) => (
                                     <tr
                                         key={event.id}
-                                        className="border-b border-[var(--border)] last:border-0"
+                                        className="border-b border-(--border) last:border-0"
                                     >
                                         <td className="py-4 pr-4 font-medium">
                                             {event.id}
@@ -154,7 +154,7 @@ export default function SecurityEventsPage() {
                                         <td className="py-4 pr-4">
                                             {event.type}
                                         </td>
-                                        <td className="py-4 pr-4 text-[var(--muted)]">
+                                        <td className="py-4 pr-4 text-(--muted)">
                                             {event.client}
                                         </td>
                                         <td className="py-4 pr-4">
@@ -172,7 +172,7 @@ export default function SecurityEventsPage() {
                                                 {event.severity}
                                             </span>
                                         </td>
-                                        <td className="py-4 text-[var(--muted)]">
+                                        <td className="py-4 text-(--muted)">
                                             {event.time}
                                         </td>
                                     </tr>

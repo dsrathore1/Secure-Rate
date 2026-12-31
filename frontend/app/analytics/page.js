@@ -67,13 +67,13 @@ export default function AnalyticsPage() {
         <DashboardLayout>
             <div className="space-y-6">
                 <div>
-                    <p className="text-xs tracking-widest text-[var(--muted)]">
+                    <p className="text-xs tracking-widest text-(--muted)">
                         SECURERATE / ANALYTICS
                     </p>
                     <h1 className="text-2xl font-bold mt-2">
                         API Analytics
                     </h1>
-                    <p className="text-sm text-[var(--muted)] mt-2">
+                    <p className="text-sm text-(--muted) mt-2">
                         Understand API traffic, usage patterns and request performance.
                     </p>
                 </div>
@@ -85,7 +85,7 @@ export default function AnalyticsPage() {
                         return (
                             <div key={item.title} className="glass glass-hover p-5">
                                 <div className="flex justify-between items-center">
-                                    <p className="text-sm text-[var(--muted)]">
+                                    <p className="text-sm text-(--muted)">
                                         {item.title}
                                     </p>
 
@@ -104,7 +104,7 @@ export default function AnalyticsPage() {
                                     {item.value}
                                 </h2>
 
-                                <p className="text-xs text-[var(--muted)] mt-2">
+                                <p className="text-xs text-(--muted) mt-2">
                                     Demonstration data
                                 </p>
                             </div>
@@ -116,7 +116,7 @@ export default function AnalyticsPage() {
                     <h2 className="text-lg font-semibold">
                         API Traffic Overview
                     </h2>
-                    <p className="text-sm text-[var(--muted)] mt-1">
+                    <p className="text-sm text-(--muted) mt-1">
                         Request volume and blocked requests throughout the day.
                     </p>
 
@@ -158,7 +158,7 @@ export default function AnalyticsPage() {
                     <h2 className="text-lg font-semibold">
                         Requests by Endpoint
                     </h2>
-                    <p className="text-sm text-[var(--muted)] mt-1">
+                    <p className="text-sm text-(--muted) mt-1">
                         Compare request volume across API endpoints.
                     </p>
 

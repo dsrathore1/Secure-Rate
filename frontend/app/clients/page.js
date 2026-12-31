@@ -34,13 +34,13 @@ export default function ClientsPage() {
             <div className="space-y-6">
                 {/* Page heading */}
                 <div>
-                    <p className="text-xs tracking-widest text-[var(--muted)]">
+                    <p className="text-xs tracking-widest text-(--muted)">
                         SECURERATE / CLIENTS
                     </p>
 
                     <h1 className="text-2xl font-bold mt-2">API Clients</h1>
 
-                    <p className="text-sm text-[var(--muted)] mt-2">
+                    <p className="text-sm text-(--muted) mt-2">
                         Manage API consumers, credentials and access status.
                     </p>
                 </div>
@@ -53,7 +53,7 @@ export default function ClientsPage() {
                         return (
                             <div key={item.title} className="glass glass-hover p-5">
                                 <div className="flex justify-between items-center">
-                                    <p className="text-sm text-[var(--muted)]">{item.title}</p>
+                                    <p className="text-sm text-(--muted)">{item.title}</p>
 
                                     <div
                                         className="p-2 rounded-xl"
@@ -68,7 +68,7 @@ export default function ClientsPage() {
 
                                 <h2 className="text-2xl font-bold mt-5">{item.value}</h2>
 
-                                <p className="text-xs text-[var(--muted)] mt-2">
+                                <p className="text-xs text-(--muted) mt-2">
                                     Demonstration data
                                 </p>
                             </div>
@@ -81,7 +81,7 @@ export default function ClientsPage() {
                     <div>
                         <h2 className="text-lg font-semibold">Registered Clients</h2>
 
-                        <p className="text-sm text-[var(--muted)] mt-1">
+                        <p className="text-sm text-(--muted) mt-1">
                             Manage applications registered with SecureRate.
                         </p>
                     </div>
@@ -91,7 +91,7 @@ export default function ClientsPage() {
 
                         <h3 className="font-medium mt-4">Client management</h3>
 
-                        <p className="text-sm text-[var(--muted)] mt-2">
+                        <p className="text-sm text-(--muted) mt-2">
                             Client records and management controls will be added next.
                         </p>
                     </div>
