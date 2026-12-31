@@ -1,7 +1,15 @@
 /Extra
 
-node_modules/
-.next/
+# Python
+__pycache__/
+*.py[cod]
+venv/
+
+# Environment variables
 .env
 .env.*
 !.env.example
+
+# Next.js
+node_modules/
+.next/
